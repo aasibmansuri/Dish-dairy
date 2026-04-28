@@ -1,0 +1,28 @@
+.nav-txt-color{
+    color: #b35b9d ;
+}
+.links:hover{
+    background-color: #703962!important;
+    border-radius: 10px !important;
+    color: aliceblue;
+}
+.logout:hover{
+    background-color: #703962 !important;
+    border-radius: 10px !important;
+    color: aliceblue;
+}
+.detailposition{
+    position: absolute;
+    right: 10% !important;
+}
+
+
+
+@media screen and (max-width : 991px) {
+    .detailposition{
+        position: static;
+    }
+    .display-n{
+        display: none !important;
+    }
+}

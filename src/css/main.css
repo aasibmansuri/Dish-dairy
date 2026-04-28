@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    font-family: "Noto Sans", sans-serif !important;
+}
+.txt-clr{
+    color: #703962 !important;
+}
+
+.cetogary-selecter{
+    width: 130px ;
+    height: 120px;
+}
+.main-head {
+    height: 150px;
+    background: #FFF;
+
+}
+
+.sidenav {
+    height: 100%;
+    background-color: #000;
+    overflow-x: hidden;
+    padding-top: 20px;
+}
+
+.buttontheme {
+    background-color: #b35b9d !important;
+    color: aliceblue;
+}
+#heart{
+    right: 0px;
+    margin: 5px 5px 0px 0px;
+}
+
+.buttontheme:hover {
+    background-color: #703962 !important;
+    color: aliceblue;
+}
+
+.borderclr {
+    border: 1px solid #ac5897 !important
+}
+
+.main {
+    padding: 0px 10px;
+}
+
+#spanid {
+    padding: 3px !important;
+    bottom: 0%;
+    background-color: #ac5897 !important;
+    border-radius: 0px 10px 0px 0px;
+}
+.nav-bg{
+    background-color: #fff3fcb4;
+}
+.wid-height{
+    width: 80% !important;
+    height: 97% !important;
+}
+.desclen{
+  white-space: nowrap; 
+  width: 250px; 
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* border: 1px solid #000000; */
+}
+
+
+@media screen and (max-width: 450px) {
+    .sidenav {
+        padding-top: 15px;
+    }
+    .wid-height{
+        width: 96% !important;
+        height: 50% !important;
+    }
+    .login-form {
+        margin-top: 10%;
+    }
+
+    .register-form {
+        margin-top: 10%;
+    }
+}
+@media screen and (max-width: 768px){
+    
+    .cetogary-selecter{
+        height: 100px   !important ;
+        width: 90px !important;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .main {
+        margin-left: 40%;
+    }
+
+    .sidenav {
+        width: 40%;
+        position: fixed;
+        z-index: 1;
+        top: 0;
+        left: 0;
+    }
+
+    .login-form {
+        margin-top: 80%;
+    }
+
+    .register-form {
+        margin-top: 20%;
+    }
+}
+
+
+.login-main-text {
+    margin-top: 20%;
+    padding: 60px;
+    color: #fff;
+}
+#userdetails{
+    width: 280px !important;
+}
+.login-main-text h2 {
+    font-weight: 300;
+}
+
+.btn-black {
+    background-color: #000 !important;
+    color: #fff;
+}
+
+.form-gap {
+    padding-top: 70px;
+}
+
+.margin-top {
+    margin-top: 75px !important;
+}
+
+.loginbg {
+    background-repeat: no-repeat !important;
+    background-size: cover;
+}
+
+.input-w {
+    width: 100% !important;
+    height: 50px !important;
+}
+
+.bg-clr {
+    background-color: rgba(254, 254, 245, 0.76);
+}
+
+.cursor {
+    cursor: pointer !important;
+}
